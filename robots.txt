@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://raygilbert.github.io/cto-game/sitemap.xml
